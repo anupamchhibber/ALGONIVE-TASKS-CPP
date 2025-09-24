@@ -1,0 +1,3 @@
+Helloooooo!!!
+This is a simple test file for Run-Length Encoding compression.
+AAAABBBCCDAA

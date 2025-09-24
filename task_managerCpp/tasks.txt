@@ -1,0 +1,5 @@
+Buy groceries|personal|25/09/2025|2|0
+Project report submission|work|28/09/2025|1|0
+Doctor appointment|personal|26/09/2025|3|0
+Prepare presentation|work|30/09/2025|1|0
+Pay bills|urgent|24/09/2025|1|0
